@@ -9,10 +9,10 @@ resolution-markers = [
     "python_full_version == '3.14.*' and sys_platform == 'win32'",
     "python_full_version == '3.14.*' and sys_platform != 'win32'",
     "python_full_version == '3.13.*' and sys_platform == 'emscripten'",
-    "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
     "python_full_version == '3.13.*' and sys_platform == 'win32'",
-    "python_full_version < '3.13' and sys_platform == 'win32'",
     "python_full_version == '3.13.*' and sys_platform != 'emscripten' and sys_platform != 'win32'",
+    "python_full_version == '3.12.*' and sys_platform == 'emscripten'",
+    "python_full_version < '3.13' and sys_platform == 'win32'",
     "(python_full_version < '3.12' and sys_platform == 'emscripten') or (python_full_version < '3.13' and sys_platform != 'emscripten' and sys_platform != 'win32')",
 ]
 
@@ -370,16 +370,16 @@ wheels = [
 
 [[package]]
 name = "duckduckgo-search"
-version = "7.4.2"
+version = "7.4.5"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "click" },
     { name = "httpx", extra = ["brotli", "http2", "socks"] },
     { name = "lxml" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/2d/1b/e1058b0ce2c8c92e17bdd6de8de8fdca7e100fb79effb3b8623ce4a6703d/duckduckgo_search-7.4.2.tar.gz", hash = "sha256:78879bed378b60897076094cc29bf10b105c8b55735fc04708ef6f7edc2aa532", size = 41911, upload-time = "2025-02-16T18:51:06.837Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/17/87/37f2204c3185ce3fcaf9d825d95f75a06fce83900f207034f6a006085a47/duckduckgo_search-7.4.5.tar.gz", hash = "sha256:6451aad95eb4ae773ec7626fc5d5cf3757361dc5f88ce55ba33499fa2714127e", size = 42487, upload-time = "2025-02-23T22:46:08.109Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/3d/dc/054889523401049c950d35967ed8244df26249961842ef9d6b1f2cd5c419/duckduckgo_search-7.4.2-py3-none-any.whl", hash = "sha256:4ed83f98377129ad6dd8130bb70cb985f8cd729e8ece7f93cd70eeecc79ce2fe", size = 34840, upload-time = "2025-02-16T18:51:05.766Z" },
+    { url = "https://files.pythonhosted.org/packages/9c/0f/22ec2e864e39f27ff54405390cfbf1513ed618b46802be01d10aed056054/duckduckgo_search-7.4.5-py3-none-any.whl", hash = "sha256:ddd6da4625dbec5cb0796f9057e22b1e5bb2b8e93a9998fee20243dae9ab103b", size = 35407, upload-time = "2025-02-23T22:46:06.154Z" },
 ]
 
 [[package]]
@@ -650,7 +650,7 @@ dependencies = [
 
 [package.metadata]
 requires-dist = [
-    { name = "duckduckgo-search", specifier = ">=7.4.2" },
+    { name = "duckduckgo-search", specifier = ">=7.4.2,<7.5" },
     { name = "mcp", extras = ["cli"], specifier = ">=2.4,<3" },
 ]
 

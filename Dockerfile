@@ -12,4 +12,4 @@ RUN uv venv --python 3.12 venv
 
 RUN uv sync --frozen
 
-CMD ["uv", "run", "python", "ddgs.py" ]
+CMD ["uv", "run", "python", "server.py" ]
