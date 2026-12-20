@@ -1,1 +1,13 @@
-.venv
+# Keep the build context minimal and avoid baking secrets into the image.
+.git
+.gitignore
+.dockerignore
+.env
+README.md
+tests/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/

@@ -10,7 +10,14 @@ services:
     ports:
       - ${PORT}:${PORT}
     environment:
-      FASTMCP_PORT: ${PORT}
+      # The server reads PORT/HOST itself; the old FASTMCP_PORT variable is
+      # no longer used. Add the address clients use to reach this container
+      # (e.g. the Docker host IP) to MCP_ALLOWED_HOSTS if it is not one of
+      # the container's own addresses, otherwise DNS-rebinding protection
+      # will reject the request with HTTP 421.
+      PORT: ${PORT:-8000}
+      HOST: ${HOST:-0.0.0.0}
+      MCP_ALLOWED_HOSTS: ${MCP_ALLOWED_HOSTS:-}
     extra_hosts:
       - "host.docker.internal:host-gateway"
     network_mode: ${NETWORK_MODE}
