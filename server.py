@@ -25,6 +25,8 @@ async def search(
     with DDGS() as ddgs:
         # Use the ddgs.text() method to perform the search
         ddgs_gen = ddgs.text(
+            # "auto" in duckduckgo-search 7.x only shuffles between DDG's own
+            # html/lite endpoints — pure DuckDuckGo, no other engines mixed in.
             query, safesearch="moderate", max_results=3, backend="auto"
         )
         # Check if there are search results

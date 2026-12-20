@@ -54,7 +54,7 @@ docker run -e PORT=9831 -p 9831:9831 mcp-ddgs
 
 ```bash
 uv sync
-PORT=8000 uv run python ddgs.py
+PORT=8000 uv run python server.py
 ```
 
 ## Client configuration
